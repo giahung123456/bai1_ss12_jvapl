@@ -1,0 +1,10 @@
+Phần 1 - Phân tích: Sức mạnh của Starter Dependency
+Trong hệ sinh thái Spring Boot, spring-boot-starter-web được gọi là một "Starter" vì nó tuân theo nguyên lý "Opinionated Defaults" (mặc định theo quan điểm của nhà phát triển). Thay vì phải tự tìm kiếm, liệt kê và quản lý phiên bản của hàng chục thư viện rời rạc, chúng ta chỉ cần khai báo một "Starter" duy nhất.
+
+Nó giúp chúng ta không phải khai báo thủ công các thư viện quan trọng sau:
+
+Thư viện Web: spring-web và spring-webmvc để xây dựng RESTful API hoặc ứng dụng web truyền thống.
+
+Thư viện Server: spring-boot-starter-tomcat (Embedded Tomcat) giúp ứng dụng chạy trực tiếp mà không cần cài Tomcat bên ngoài.
+
+Thư viện hỗ trợ: jackson-databind (để xử lý JSON), hibernate-validator (để validate dữ liệu), và các thư viện logging.
